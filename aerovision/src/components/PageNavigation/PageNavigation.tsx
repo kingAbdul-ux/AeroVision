@@ -45,13 +45,13 @@ export default function PageNavigation() {
 
   return (
 
-    <section className="bg-[#07111F] px-6 py-12">
+    <section className="bg-[var(--color-aviation-midnight)] px-6 py-12">
 
       <div className="max-w-7xl mx-auto">
 
         <div className="mb-8">
 
-          <p className="text-sky-400 text-sm font-medium">
+          <p className="text-[var(--color-aviation-sky-light)] text-sm font-medium">
             Explore AeroVision
           </p>
 
@@ -124,7 +124,7 @@ export default function PageNavigation() {
                 </h3>
 
 
-                <p className="text-gray-500 text-sm mt-1">
+                <p className="text-slate-400 text-sm mt-1">
 
                   {isActive
                     ? "You are here"

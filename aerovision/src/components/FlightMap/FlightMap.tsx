@@ -88,7 +88,7 @@ export default function FlightMap() {
   }, []);
 
   return (
-    <section className="bg-[#08121b] px-4 py-14 sm:px-6 sm:py-20">
+    <section className="bg-[var(--color-aviation-deep)] px-4 py-14 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-7xl">
 
         {/* Heading */}
@@ -103,7 +103,7 @@ export default function FlightMap() {
             Global Flight Map
           </h2>
 
-          <p className="mt-3 max-w-xl text-sm text-[#a7bbc2] sm:text-base">
+          <p className="mt-3 max-w-xl text-sm text-slate-400 sm:text-base">
             Real-time positions from the global airspace network.
           </p>
 

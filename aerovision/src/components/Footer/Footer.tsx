@@ -3,7 +3,7 @@ import { Plane } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#9ab7c3]/20 bg-[#071018]">
+    <footer className="border-t border-white/10 bg-[var(--color-aviation-deep)]">
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12">
 

@@ -88,7 +88,7 @@ export default function SearchBar() {
 
           onClick={searchFlights}
 
-          className="border border-[#f5b942] bg-[#f5b942] text-sm font-bold uppercase tracking-[0.1em] text-[#08121b] transition hover:bg-[#ffd16b]"
+          className="border border-[var(--color-aviation-amber)] bg-[var(--color-aviation-amber)] text-sm font-bold uppercase tracking-[0.1em] text-[var(--color-aviation-deep)] transition hover:bg-[#ffd16b]"
 
         >
 

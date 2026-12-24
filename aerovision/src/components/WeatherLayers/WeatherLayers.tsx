@@ -1,15 +1,9 @@
 import { useState } from "react";
 import { TileLayer } from "react-leaflet";
 
-const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
-
 export default function WeatherLayers() {
   const [precipitation, setPrecipitation] = useState(false);
   const [clouds, setClouds] = useState(false);
-
-  if (!API_KEY) {
-    return null;
-  }
 
   return (
     <>
@@ -55,7 +49,7 @@ export default function WeatherLayers() {
       {/* Precipitation layer */}
       {precipitation && (
         <TileLayer
-          url={`https://tile.openweathermap.org/map/precipitation_new/{z}/{x}/{y}.png?appid=${API_KEY}`}
+          url="/api/weather/tile/precipitation_new/{z}/{x}/{y}.png"
           opacity={0.6}
           attribution="© OpenWeather"
         />
@@ -64,7 +58,7 @@ export default function WeatherLayers() {
       {/* Cloud layer */}
       {clouds && (
         <TileLayer
-          url={`https://tile.openweathermap.org/map/clouds_new/{z}/{x}/{y}.png?appid=${API_KEY}`}
+          url="/api/weather/tile/clouds_new/{z}/{x}/{y}.png"
           opacity={0.6}
           attribution="© OpenWeather"
         />

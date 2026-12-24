@@ -7,9 +7,13 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server.cjs",
+    "start:production": "node server.cjs"
   },
   "dependencies": {
+    "@google/genai": "^2.32.0",
+    "@neon/neon-js": "^0.10.2",
     "@tailwindcss/vite": "^4.3.3",
     "axios": "^1.19.0",
     "cors": "^2.8.6",

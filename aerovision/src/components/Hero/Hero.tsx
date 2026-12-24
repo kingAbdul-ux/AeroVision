@@ -56,13 +56,13 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-[calc(100vh-68px)] overflow-hidden border-b border-[#9ab7c3]/15 bg-[#08121b]">
+    <section className="relative min-h-[calc(100vh-68px)] overflow-hidden border-b border-[#9ab7c3]/15 bg-[var(--color-aviation-deep)]">
 
       <div className="absolute inset-0 opacity-30" style={{ backgroundImage: "linear-gradient(115deg, transparent 20%, rgba(245,185,66,.08) 20.2%, transparent 20.5%), linear-gradient(295deg, transparent 58%, rgba(99,177,202,.08) 58.2%, transparent 58.5%)" }} />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-16 pt-24 sm:px-6 sm:pb-20 sm:pt-28 lg:pt-32">
 
-        <div className="mb-8 flex items-center gap-3 text-[#91aab5]">
+        <div className="mb-8 flex items-center gap-3 text-slate-400">
           <span className="h-2 w-2 rounded-full bg-[#5ee6a8] shadow-[0_0_12px_#5ee6a8]" />
           <span className="eyebrow">Live airspace network / operational</span>
           <span className="hidden h-px flex-1 bg-[#9ab7c3]/20 sm:block" />
@@ -85,12 +85,12 @@ export default function Hero() {
             <h1 className="display-heading mt-4 text-5xl font-bold leading-[0.9] text-white sm:mt-5 sm:text-7xl md:text-8xl">
               Above the
 
-              <span className="block text-[#f5b942]">
+              <span className="block text-[var(--color-aviation-amber)]">
                 ordinary.
               </span>
             </h1>
 
-            <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-[#a7bbc2] sm:mt-6 sm:text-lg lg:mx-0">
+            <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-slate-400 sm:mt-6 sm:text-lg lg:mx-0">
               Track the world&apos;s aircraft in motion. Read the network, find your flight, and keep a clear view of the sky.
             </p>
 
@@ -98,14 +98,14 @@ export default function Hero() {
 
               <Link
                 to="/flights"
-                className="border border-[#f5b942] bg-[#f5b942] px-7 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-[#08121b] transition hover:bg-[#ffd16b]"
+                className="border border-[var(--color-aviation-amber)] bg-[var(--color-aviation-amber)] px-7 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-[var(--color-aviation-deep)] transition hover:bg-[#ffd16b]"
               >
                 Explore Flights
               </Link>
 
               <Link
                 to="/dashboard"
-                className="border border-[#9ab7c3]/30 px-7 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-white transition hover:border-[#f5b942] hover:text-[#f5b942]"
+                className="border border-slate-600/30 px-7 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-white transition hover:border-[var(--color-aviation-amber)] hover:text-[var(--color-aviation-amber)]"
               >
                 View Dashboard
               </Link>
@@ -121,7 +121,7 @@ export default function Hero() {
                     : stats.aircraft.toLocaleString()}
                 </h2>
 
-                <p className="eyebrow mt-1 text-[#91aab5]">
+                <p className="eyebrow mt-1 text-slate-400">
                   Live Aircraft
                 </p>
               </div>
@@ -133,7 +133,7 @@ export default function Hero() {
                     : stats.countries.toLocaleString()}
                 </h2>
 
-                <p className="eyebrow mt-1 text-[#91aab5]">
+                <p className="eyebrow mt-1 text-slate-400">
                   Countries Tracked
                 </p>
               </div>
@@ -143,7 +143,7 @@ export default function Hero() {
                   {loading ? "..." : "Live"}
                 </h2>
 
-                <p className="eyebrow mt-1 text-[#91aab5]">
+                <p className="eyebrow mt-1 text-slate-400">
                   Aircraft Tracking
                 </p>
               </div>

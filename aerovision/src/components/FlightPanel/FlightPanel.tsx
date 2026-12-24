@@ -16,23 +16,23 @@ export default function FlightPanel({
 }: FlightPanelProps) {
 
   return (
-    <div className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl p-6">
+    <div className="rounded-3xl border border-white/10 bg-[var(--color-aviation-deep)] backdrop-blur-xl p-6">
 
       <h2 className="text-2xl font-bold text-white">
         {flight.id}
       </h2>
 
 
-      <p className="text-sky-400 mt-2">
+      <p className="text-[var(--color-aviation-sky-light)] mt-2">
         {flight.airline}
       </p>
 
 
-      <div className="mt-6 space-y-4 text-gray-300">
+      <div className="mt-6 space-y-4 text-slate-400">
 
 
         <div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-slate-500">
             Aircraft
           </p>
 
@@ -43,7 +43,7 @@ export default function FlightPanel({
 
 
         <div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-slate-500">
             Route
           </p>
 
@@ -54,18 +54,18 @@ export default function FlightPanel({
 
 
         <div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-slate-500">
             Status
           </p>
 
-          <p className="text-green-400">
+          <p className="text-[var(--color-aviation-amber-dark)]">
             {flight.status}
           </p>
         </div>
 
 
         <div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-slate-500">
             Altitude
           </p>
 
@@ -76,7 +76,7 @@ export default function FlightPanel({
 
 
         <div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-slate-500">
             Speed
           </p>
 

@@ -47,7 +47,7 @@ export default function FlightCard({
         </div>
 
 
-        <span className="rounded-full bg-green-500/20 px-4 py-1 text-green-400 text-sm">
+        <span className="rounded-full bg-[var(--color-aviation-amber)]/20 px-4 py-1 text-[var(--color-aviation-amber-dark)] text-sm">
           {status}
         </span>
 

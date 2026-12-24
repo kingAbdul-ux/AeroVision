@@ -44,13 +44,13 @@ const airports = [
 
 export default function AirportSection() {
   return (
-    <section className="bg-[#07111F] py-20">
+    <section className="bg-[var(--color-aviation-midnight)] py-20">
 
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-12">
 
-          <p className="text-sky-400 text-lg">
+          <p className="text-[var(--color-aviation-sky-light)] text-lg">
             Global Airports
           </p>
 
@@ -58,7 +58,7 @@ export default function AirportSection() {
             Explore Airports
           </h2>
 
-          <p className="text-gray-400 mt-4">
+          <p className="text-slate-400 mt-4">
             Discover major aviation hubs around the world.
           </p>
 

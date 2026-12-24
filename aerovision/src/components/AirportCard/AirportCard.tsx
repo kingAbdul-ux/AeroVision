@@ -20,7 +20,7 @@ export default function AirportCard({
   image,
 }: AirportCardProps) {
   return (
-    <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl transition duration-300 hover:-translate-y-2 hover:border-sky-400/40">
+    <div className="group overflow-hidden rounded-3xl border border-white/10 bg-[var(--color-aviation-deep)] backdrop-blur-xl transition duration-300 hover:-translate-y-2 hover:border-sky-400/40">
 
       {/* Image */}
 
@@ -57,7 +57,7 @@ export default function AirportCard({
         </div>
 
 
-        <p className="mt-3 wrap-break-word text-sm text-gray-400 sm:text-base">
+        <p className="mt-3 wrap-break-word text-sm text-slate-400 sm:text-base">
           {location}
         </p>
 
@@ -67,7 +67,7 @@ export default function AirportCard({
         <div className="mt-5 space-y-3 border-t border-white/10 pt-4">
 
           <div>
-            <p className="text-xs text-gray-500 sm:text-sm">
+            <p className="text-xs text-slate-500 sm:text-sm">
               Coordinates
             </p>
 
@@ -78,7 +78,7 @@ export default function AirportCard({
 
 
           <div>
-            <p className="text-xs text-gray-500 sm:text-sm">
+            <p className="text-xs text-slate-500 sm:text-sm">
               ICAO
             </p>
 
@@ -89,7 +89,7 @@ export default function AirportCard({
 
 
           <div>
-            <p className="text-xs text-gray-500 sm:text-sm">
+            <p className="text-xs text-slate-500 sm:text-sm">
               Time Zone
             </p>
 
@@ -100,7 +100,7 @@ export default function AirportCard({
 
 
           <div>
-            <p className="text-xs text-gray-500 sm:text-sm">
+            <p className="text-xs text-slate-500 sm:text-sm">
               Runways
             </p>
 

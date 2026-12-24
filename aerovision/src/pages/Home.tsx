@@ -7,7 +7,7 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
   function search(event: React.FormEvent) { event.preventDefault(); const value = query.trim(); navigate(value ? `/flights?search=${encodeURIComponent(value)}` : "/flights"); }
-  return <main className="relative overflow-hidden"><div className="pointer-events-none absolute -left-32 top-8 h-80 w-80 rounded-full bg-sky-200/45 blur-3xl"/><div className="pointer-events-none absolute right-0 top-28 h-72 w-72 rounded-full bg-cyan-100/60 blur-3xl"/>
+  return <main className="relative overflow-hidden"><div className="pointer-events-none absolute -left-32 top-8 h-80 w-80 rounded-full bg-[#4e9fe7]/25 blur-3xl"/><div className="pointer-events-none absolute right-0 top-28 h-72 w-72 rounded-full bg-[#7dd3fc]/40 blur-3xl"/>
     <section className="relative"><div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-20">
       <div><p className="eyebrow">Aviation intelligence, made clear</p><h1 className="display-heading mt-4 max-w-xl text-4xl font-extrabold leading-[1.05] sm:text-5xl">See the World in Flight.</h1><p className="page-copy mt-5 max-w-xl text-base sm:text-lg">Explore flight activity, airport information, live aircraft positions and local aviation weather from one precise, dependable workspace.</p>
       <div className="mt-7 flex flex-wrap gap-3"><Link to="/flights" className="primary-button inline-flex items-center gap-2">Explore flights <ArrowRight size={17}/></Link><Link to="/map" className="secondary-button inline-flex items-center gap-2"><Map size={17}/> View live map</Link></div>

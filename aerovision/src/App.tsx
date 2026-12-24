@@ -2,9 +2,11 @@ import {
   BrowserRouter,
   Routes,
   Route,
+  useLocation,
 } from "react-router-dom";
 
 import {
+  useEffect,
   lazy,
   Suspense,
 } from "react";
@@ -20,12 +22,14 @@ const FlightDetails = lazy(
 const Airports = lazy(() => import("./pages/Airports"));
 const LiveMap = lazy(() => import("./pages/LiveMap"));
 const Weather = lazy(() => import("./pages/Weather"));
+const AviationAI = lazy(() => import("./pages/AviationAI"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 function PageLoader() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-50">
+    <main className="flex min-h-screen items-center justify-center bg-[var(--color-aviation-cloud)]">
       <div className="text-center">
-        <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-sky-600" />
+        <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-[var(--color-aviation-sky)]" />
 
         <p className="mt-4 text-sm text-slate-500">
           Loading AeroVision...
@@ -38,6 +42,7 @@ function PageLoader() {
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
 
       <Suspense fallback={<PageLoader />}>
@@ -78,8 +83,28 @@ export default function App() {
             element={<Weather />}
           />
 
+          <Route
+            path="/aviation-ai"
+            element={<AviationAI />}
+          />
+
+          <Route
+            path="*"
+            element={<NotFound />}
+          />
+
         </Routes>
       </Suspense>
     </BrowserRouter>
   );
+}
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, [pathname]);
+
+  return null;
 }

@@ -16,7 +16,7 @@ export default function AirportCard({
 }: AirportCardProps) {
 
   return (
-    <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl hover:-translate-y-2 transition duration-300">
+    <div className="group overflow-hidden rounded-3xl border border-white/10 bg-[var(--color-aviation-deep)] backdrop-blur-xl hover:-translate-y-2 transition duration-300">
 
 
       <div className="h-48 overflow-hidden">
@@ -40,19 +40,19 @@ export default function AirportCard({
           </h2>
 
 
-          <span className="text-sky-400 font-bold">
+          <span className="text-[var(--color-aviation-sky-light)] font-bold">
             {code}
           </span>
 
         </div>
 
 
-        <p className="text-gray-400 mt-3">
+        <p className="text-slate-400 mt-3">
           {location}
         </p>
 
 
-        <div className="mt-5 text-gray-300">
+        <div className="mt-5 text-slate-300">
 
           <p>
             Annual Passengers:

@@ -31,8 +31,6 @@ const aircraftIcon = L.icon({
   popupAnchor: [0, -20],
 });
 
-const OPENWEATHER_KEY =
-  import.meta.env.VITE_OPENWEATHER_API_KEY;
 
 function FocusAircraft({
   aircraft,
@@ -77,10 +75,6 @@ function WeatherLayers() {
       window.clearInterval(intervalId);
     };
   }, []);
-
-  if (!OPENWEATHER_KEY) {
-    return null;
-  }
 
   return (
     <>
@@ -133,7 +127,7 @@ function WeatherLayers() {
       {showPrecipitation && (
         <TileLayer
           key={`precipitation-${weatherRefreshKey}`}
-          url={`https://tile.openweathermap.org/map/precipitation_new/{z}/{x}/{y}.png?appid=${OPENWEATHER_KEY}`}
+          url="/api/weather/tile/precipitation_new/{z}/{x}/{y}.png"
           opacity={0.6}
           attribution="© OpenWeather"
         />
@@ -143,7 +137,7 @@ function WeatherLayers() {
       {showClouds && (
         <TileLayer
           key={`clouds-${weatherRefreshKey}`}
-          url={`https://tile.openweathermap.org/map/clouds_new/{z}/{x}/{y}.png?appid=${OPENWEATHER_KEY}`}
+          url="/api/weather/tile/clouds_new/{z}/{x}/{y}.png"
           opacity={0.6}
           attribution="© OpenWeather"
         />

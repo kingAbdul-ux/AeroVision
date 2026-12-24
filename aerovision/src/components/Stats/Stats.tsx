@@ -98,12 +98,12 @@ export default function Stats() {
   ];
 
   return (
-    <section className="bg-[#08121b] px-4 py-12 sm:px-6 sm:py-16">
+    <section className="bg-[var(--color-aviation-deep)] px-4 py-12 sm:px-6 sm:py-16">
       <div className="mx-auto max-w-7xl">
 
         {error && (
-          <div className="mb-6 rounded-2xl border border-yellow-500/20 bg-yellow-500/10 p-4">
-            <p className="text-sm text-yellow-300">
+          <div className="mb-6 rounded-2xl border border-[var(--color-aviation-amber)]/20 bg-[var(--color-aviation-amber)]/10 p-4">
+            <p className="text-sm text-[var(--color-aviation-amber)]">
               Live aircraft statistics unavailable: {error}
             </p>
           </div>
@@ -116,12 +116,12 @@ export default function Stats() {
             return (
               <div
                 key={card.label}
-                className="aviation-panel relative overflow-hidden p-4 text-left transition duration-300 hover:-translate-y-1 hover:border-[#f5b942]/60 sm:p-6 lg:p-8"
+                className="aviation-panel relative overflow-hidden p-4 text-left transition duration-300 hover:-translate-y-1 hover:border-[var(--color-aviation-amber)]/60 sm:p-6 lg:p-8"
               >
                 <div className="flex justify-between">
-                  <div className="flex h-11 w-11 items-center justify-center border border-[#f5b942]/30 bg-[#f5b942]/10 sm:h-14 sm:w-14">
+                  <div className="flex h-11 w-11 items-center justify-center border border-[var(--color-aviation-amber)]/30 bg-[var(--color-aviation-amber)]/10 sm:h-14 sm:w-14">
                     <Icon
-                      className="text-[#f5b942]"
+                      className="text-[var(--color-aviation-amber)]"
                       size={24}
                     />
                   </div>
@@ -131,7 +131,7 @@ export default function Stats() {
                   {card.value}
                 </h2>
 
-                <p className="eyebrow mt-2 text-[#91aab5]">
+                <p className="eyebrow mt-2 text-slate-400">
                   {card.label}
                 </p>
               </div>

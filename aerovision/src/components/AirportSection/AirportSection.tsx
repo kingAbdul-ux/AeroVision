@@ -94,14 +94,14 @@ export default function AirportSection() {
   }, []);
 
   return (
-    <section className="bg-[#07111F] px-4 py-14 sm:px-6 sm:py-20">
+    <section className="bg-[var(--color-aviation-midnight)] px-4 py-14 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-7xl">
 
         {/* Heading */}
 
         <div className="mb-10 text-center sm:mb-12">
 
-          <p className="text-base text-sky-400 sm:text-lg">
+          <p className="text-base text-[var(--color-aviation-sky-light)] sm:text-lg">
             Global Airports
           </p>
 
@@ -109,7 +109,7 @@ export default function AirportSection() {
             Explore Airports
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-400 sm:text-base">
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-slate-400 sm:text-base">
             Discover major aviation hubs around the world.
           </p>
 
@@ -119,8 +119,8 @@ export default function AirportSection() {
         {/* Loading */}
 
         {loading && (
-          <div className="rounded-2xl border border-sky-400/10 bg-sky-500/5 p-5 text-center">
-            <p className="text-sm text-sky-400">
+          <div className="rounded-2xl border border-[var(--color-aviation-sky-light)]/10 bg-[var(--color-aviation-sky-light)]/5 p-5 text-center">
+            <p className="text-sm text-[var(--color-aviation-sky-light)]">
               Loading airport data...
             </p>
           </div>

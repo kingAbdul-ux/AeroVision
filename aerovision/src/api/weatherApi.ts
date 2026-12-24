@@ -1,27 +1,15 @@
-import axios from "axios";
-
-const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
-
-const BASE_URL = "https://api.openweathermap.org/data/2.5";
+import apiClient from "./apiClient";
 
 export async function getCurrentWeather(
   latitude: number,
   longitude: number
 ) {
-  if (!API_KEY) {
-    throw new Error(
-      "VITE_OPENWEATHER_API_KEY is missing."
-    );
-  }
-
-  const response = await axios.get(
-    `${BASE_URL}/weather`,
+  const response = await apiClient.get(
+    "/api/weather/current",
     {
       params: {
         lat: latitude,
         lon: longitude,
-        appid: API_KEY,
-        units: "metric",
       },
     }
   );
